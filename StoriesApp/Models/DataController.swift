@@ -25,7 +25,7 @@ class DataController {
                 )
                 context.insert(mock)
             }
-
+            
             return container
         } catch {
             fatalError("Failed to create model container for previewing: \(error.localizedDescription)")
